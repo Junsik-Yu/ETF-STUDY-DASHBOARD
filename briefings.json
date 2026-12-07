@@ -1,5 +1,190 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "2026-12-07 ETF 시장 점검",
+    "summary": "ETF 10종 중 7종의 비공식 일별 시세 확인. 미확인 수치는 표시하지 않습니다. 뉴스 헤드라인은 검증된 인과관계가 아닙니다.",
+    "topics": [
+      "ETF",
+      "금리",
+      "환율",
+      "AI",
+      "반도체"
+    ],
+    "study": "오늘의 개념: 서로 다른 시장의 종가와 환율 기준시각이 다르면 ETF 수익률을 직접 비교하면 안 됩니다.",
+    "sourceStatus": "Yahoo Finance 비공식 차트 API·Google News RSS. 지연·누락 가능. 투자판단 전 거래소/운용사 확인 필요.",
+    "etfs": [
+      {
+        "name": "KODEX 미국AI소프트웨어TOP10",
+        "market": "KR",
+        "symbol": null,
+        "status": "symbol_unverified",
+        "price": null,
+        "change_pct": null
+      },
+      {
+        "name": "TIGER 미국S&P500",
+        "market": "KR",
+        "symbol": "360750.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 23795.0,
+        "change_pct": -0.813,
+        "asof": "2026-12-07",
+        "source_url": "https://finance.yahoo.com/quote/360750.KS/history/"
+      },
+      {
+        "name": "KODEX 미국S&P500",
+        "market": "KR",
+        "symbol": "379800.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 21570.0,
+        "change_pct": -0.828,
+        "asof": "2026-12-07",
+        "source_url": "https://finance.yahoo.com/quote/379800.KS/history/"
+      },
+      {
+        "name": "KODEX 미국나스닥100",
+        "market": "KR",
+        "symbol": "379810.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 23370.0,
+        "change_pct": -0.806,
+        "asof": "2026-12-07",
+        "source_url": "https://finance.yahoo.com/quote/379810.KS/history/"
+      },
+      {
+        "name": "KODEX 미국반도체",
+        "market": "KR",
+        "symbol": null,
+        "status": "symbol_unverified",
+        "price": null,
+        "change_pct": null
+      },
+      {
+        "name": "KODEX 미국AI전력핵심인프라",
+        "market": "KR",
+        "symbol": null,
+        "status": "symbol_unverified",
+        "price": null,
+        "change_pct": null
+      },
+      {
+        "name": "TIGER 미국필라델피아반도체나스닥",
+        "market": "KR",
+        "symbol": "381180.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 31810.0,
+        "change_pct": -2.737,
+        "asof": "2026-12-07",
+        "source_url": "https://finance.yahoo.com/quote/381180.KS/history/"
+      },
+      {
+        "name": "QQQ",
+        "market": "US",
+        "symbol": "QQQ",
+        "status": "unofficial_yahoo_daily",
+        "price": 654.41,
+        "change_pct": -2.641,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/QQQ/history/"
+      },
+      {
+        "name": "SCHD",
+        "market": "US",
+        "symbol": "SCHD",
+        "status": "unofficial_yahoo_daily",
+        "price": 35.71,
+        "change_pct": 0.337,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/SCHD/history/"
+      },
+      {
+        "name": "VIG",
+        "market": "US",
+        "symbol": "VIG",
+        "status": "unofficial_yahoo_daily",
+        "price": 245.41,
+        "change_pct": -0.503,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/VIG/history/"
+      }
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "status": "unofficial_yahoo_daily",
+        "price": 7297.0698,
+        "change_pct": -1.471,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+      },
+      {
+        "name": "Nasdaq",
+        "symbol": "^IXIC",
+        "status": "unofficial_yahoo_daily",
+        "price": 24186.7793,
+        "change_pct": -2.366,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+      },
+      {
+        "name": "SOX",
+        "symbol": "^SOX",
+        "status": "unofficial_yahoo_daily",
+        "price": 9362.4805,
+        "change_pct": -6.397,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+      },
+      {
+        "name": "US 10Y yield",
+        "symbol": "^TNX",
+        "status": "unofficial_yahoo_daily",
+        "price": 5.022,
+        "change_pct": -1.064,
+        "asof": "2026-12-04",
+        "source_url": "https://finance.yahoo.com/quote/%5ETNX/history/"
+      },
+      {
+        "name": "USD/KRW",
+        "symbol": "KRW=X",
+        "status": "unofficial_yahoo_daily",
+        "price": 1316.08,
+        "change_pct": -0.024,
+        "asof": "2026-12-07",
+        "source_url": "https://finance.yahoo.com/quote/KRW%3DX/history/"
+      }
+    ],
+    "news": [
+      {
+        "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmk2RXptZ0FfYjMxdkNZREZ6bnAzT3RBN2cxblVFWFZRYml2Y1p4UWZJMmdNREFGS1llSWhFd2otRE1VVmhuQ2ttWGZxcFJvRXpvMExWRzdZaHNXRDdicm9KcVVnZDltSUR0RUMyai1HNFZuTngyS2hkSUVOWVhtQXptN1dmUW14aGZldFNKczhBRXRjaUN4Ny1nUXl0X2VIOXNneGtyNDBDYnBfWWFSZTFhRHVEUU15alZqQkJuS2k0bHhxQlpUSmhaYjlsV3lNUC1Hbm4tRQ?oc=5",
+        "published": "Sun, 06 Dec 2026 17:35:01 GMT"
+      },
+      {
+        "title": "Everyday investors dump most stocks in a decade, save for 2 AI giants - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5",
+        "published": "Sun, 06 Dec 2026 15:26:00 GMT"
+      },
+      {
+        "title": "Amazon vs. Nvidia: Can Trainium Chips Threaten Nvidia's AI Dominance? - Coinpaper",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGJTM2FDZjdvWXg5SnotWnQ1cEdfNThjM0hRanFfcmgwbVoxelliYzBiaEtCRThSeEdHdW4wcThPSEZxMTE4UVRrR21ndXVOZEdrVlJzZFBudDRHVVpkV1dGb3k0a1BXSlVpbUJqanJWNFdCaklFRFRrcGNXX2N5Y1lRMUtJeUtSZnU0R0R2blZCeFgwN25Ldmpn?oc=5",
+        "published": "Sun, 06 Dec 2026 16:26:29 GMT"
+      },
+      {
+        "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
+        "published": "Sat, 05 Dec 2026 03:14:00 GMT"
+      },
+      {
+        "title": "Nvidia Filing Delay and OpenAI Revenue Stagnation Reignite AI Bubble Debate - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wOW05eVE5TEQ4bVBrbHdqMDFNRHJ5ei0tbjg4QlZUY00tMXQwYkVLZXlQX3lnS3AtMms5N1V5SzRrdXlic04xU2xVWWQzUDYybUFVdWMwa3RtaVNzajA2eWp4bE91aGxmTE5ESEJmMXRSenhucnc?oc=5",
+        "published": "Sun, 06 Dec 2026 09:55:00 GMT"
+      }
+    ],
+    "generated_at": "2026-12-07T02:49:49.087199+00:00"
+  },
+  {
     "date": "2026-12-04",
     "title": "2026-12-04 ETF 시장 점검",
     "summary": "ETF 10종 중 7종의 비공식 일별 시세 확인. 미확인 수치는 표시하지 않습니다. 뉴스 헤드라인은 검증된 인과관계가 아닙니다.",
