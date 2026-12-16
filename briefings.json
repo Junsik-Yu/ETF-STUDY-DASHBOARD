@@ -1,5 +1,190 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "2026-12-16 ETF 시장 점검",
+    "summary": "ETF 10종 중 7종의 비공식 일별 시세 확인. 미확인 수치는 표시하지 않습니다. 뉴스 헤드라인은 검증된 인과관계가 아닙니다.",
+    "topics": [
+      "ETF",
+      "금리",
+      "환율",
+      "AI",
+      "반도체"
+    ],
+    "study": "오늘의 개념: 서로 다른 시장의 종가와 환율 기준시각이 다르면 ETF 수익률을 직접 비교하면 안 됩니다.",
+    "sourceStatus": "Yahoo Finance 비공식 차트 API·Google News RSS. 지연·누락 가능. 투자판단 전 거래소/운용사 확인 필요.",
+    "etfs": [
+      {
+        "name": "KODEX 미국AI소프트웨어TOP10",
+        "market": "KR",
+        "symbol": null,
+        "status": "symbol_unverified",
+        "price": null,
+        "change_pct": null
+      },
+      {
+        "name": "TIGER 미국S&P500",
+        "market": "KR",
+        "symbol": "360750.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 23135.0,
+        "change_pct": -1.385,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/360750.KS/history/"
+      },
+      {
+        "name": "KODEX 미국S&P500",
+        "market": "KR",
+        "symbol": "379800.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 20970.0,
+        "change_pct": -1.341,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/379800.KS/history/"
+      },
+      {
+        "name": "KODEX 미국나스닥100",
+        "market": "KR",
+        "symbol": "379810.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 22995.0,
+        "change_pct": -0.969,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/379810.KS/history/"
+      },
+      {
+        "name": "KODEX 미국반도체",
+        "market": "KR",
+        "symbol": null,
+        "status": "symbol_unverified",
+        "price": null,
+        "change_pct": null
+      },
+      {
+        "name": "KODEX 미국AI전력핵심인프라",
+        "market": "KR",
+        "symbol": null,
+        "status": "symbol_unverified",
+        "price": null,
+        "change_pct": null
+      },
+      {
+        "name": "TIGER 미국필라델피아반도체나스닥",
+        "market": "KR",
+        "symbol": "381180.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 31055.0,
+        "change_pct": -1.036,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/381180.KS/history/"
+      },
+      {
+        "name": "QQQ",
+        "market": "US",
+        "symbol": "QQQ",
+        "status": "unofficial_yahoo_daily",
+        "price": 631.8,
+        "change_pct": -1.369,
+        "asof": "2026-12-14",
+        "source_url": "https://finance.yahoo.com/quote/QQQ/history/"
+      },
+      {
+        "name": "SCHD",
+        "market": "US",
+        "symbol": "SCHD",
+        "status": "unofficial_yahoo_daily",
+        "price": 33.63,
+        "change_pct": -1.146,
+        "asof": "2026-12-14",
+        "source_url": "https://finance.yahoo.com/quote/SCHD/history/"
+      },
+      {
+        "name": "VIG",
+        "market": "US",
+        "symbol": "VIG",
+        "status": "unofficial_yahoo_daily",
+        "price": 236.32,
+        "change_pct": -1.072,
+        "asof": "2026-12-14",
+        "source_url": "https://finance.yahoo.com/quote/VIG/history/"
+      }
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "status": "unofficial_yahoo_daily",
+        "price": 6893.46,
+        "change_pct": -1.305,
+        "asof": "2026-12-15",
+        "source_url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+      },
+      {
+        "name": "Nasdaq",
+        "symbol": "^IXIC",
+        "status": "unofficial_yahoo_daily",
+        "price": 23106.4277,
+        "change_pct": -0.868,
+        "asof": "2026-12-15",
+        "source_url": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+      },
+      {
+        "name": "SOX",
+        "symbol": "^SOX",
+        "status": "unofficial_yahoo_daily",
+        "price": 8840.1865,
+        "change_pct": -0.516,
+        "asof": "2026-12-15",
+        "source_url": "https://finance.yahoo.com/quote/%5ESOX/history/"
+      },
+      {
+        "name": "US 10Y yield",
+        "symbol": "^TNX",
+        "status": "unofficial_yahoo_daily",
+        "price": 4.839,
+        "change_pct": -0.412,
+        "asof": "2026-12-15",
+        "source_url": "https://finance.yahoo.com/quote/%5ETNX/history/"
+      },
+      {
+        "name": "USD/KRW",
+        "symbol": "KRW=X",
+        "status": "unofficial_yahoo_daily",
+        "price": 1355.92,
+        "change_pct": 2.47,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/KRW%3DX/history/"
+      }
+    ],
+    "news": [
+      {
+        "title": "The Bank of Nvidia Opens a Buy Now, Pay Later Department - The Dark Side Of The Boom",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDdXSGtCUnpJcHJON083MXBhY0tLb2I2YkUxQlNlTE9YRUM4ZGR6aDYybjh6UHEzU1BEN1pfRS1IY1hwNW9GUFZXUVJ4WHI0Q2ZVemdnbEQ5N29pelNZbEhzalBCZWI2ZnNIY1VZTnVHd19iajFKZkxLaHpYczZLQ1hLOU4?oc=5",
+        "published": "Tue, 15 Dec 2026 23:30:45 GMT"
+      },
+      {
+        "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
+        "published": "Tue, 15 Dec 2026 12:58:03 GMT"
+      },
+      {
+        "title": "Nvidia vs. AMD vs. Broadcom: How the AI Chip Market Is Changing in 2027? - Coinpaper",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTg4WkhRbEtoek5mY2gxQjJWQVdOSERsZGt1YVFMRFdLcm5IMXRpUVdRQnRWZ014aDFBM0Z2Q0s0cGd2czJJeEJJVXpRYkJmSzZpdDl0Y1dyem1VUmZYdWtGSUZFWkZQeS1TSjQ0dHhRenBleTh5bjl4RS13bkZmNTlybjRLYUo2ZnZUbUdGRWhwcnFWdzFsajRhTjc?oc=5",
+        "published": "Tue, 15 Dec 2026 18:31:12 GMT"
+      },
+      {
+        "title": "Amazon eyes $8B Nvidia chip sale and leaseback deal to ease AI spending strain - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEZuaC00RHFtUDUyeTF2SGV5RDJTemlGMUJHbnhZaml0dmN1S1RnSFdscHFrZXVXZF9DX19wQ3BQQV9RdGpCYlBiNUlmdjRHS1h3MS1DaFBlZzdjM284dFNHMUpKbWNXUThXSnp4LWlGYWU4LWtyQ1JNd0JMbmZyLXVJalFDVFliMC1KSXBaUVEzMEd2Q1pIM3UzeE1aVEZPLUh1ZUVtR3dFNHA0T2huMHJiZEM?oc=5",
+        "published": "Tue, 15 Dec 2026 09:17:48 GMT"
+      },
+      {
+        "title": "Reeling market, Nvidia worries shroud AI growth in uncertainty - Finance & Commerce",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakdOWTBqbzJVOWMwcE9ibm83RHlTQ3VGcmlETy1qOW50SjhHTXY0aWdGSWhmUzhhRV9RelJuOFVWaGlPN216OU9sYjdLQXR5RURQLUxucWQ5UEU4RnFucTU5bVhUMkhBUFNaMmxuMDEzVHdJbS1vTlZhM2lwSnN6eGV0QmZsNUt6SFdwR3lGU2lKZUsx?oc=5",
+        "published": "Mon, 14 Dec 2026 22:15:22 GMT"
+      }
+    ],
+    "generated_at": "2026-12-16T02:31:24.869474+00:00"
+  },
+  {
     "date": "2026-12-14",
     "title": "2026-12-14 ETF 시장 점검",
     "summary": "ETF 10종 중 7종의 비공식 일별 시세 확인. 미확인 수치는 표시하지 않습니다. 뉴스 헤드라인은 검증된 인과관계가 아닙니다.",
