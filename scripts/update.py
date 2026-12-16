@@ -6,8 +6,8 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'briefings.json'
 KST=ZoneInfo('Asia/Seoul')
 TODAY=datetime.datetime.now(KST).date().isoformat()
-WATCH=[('KODEX 미국AI소프트웨어TOP10','KR',''),('TIGER 미국S&P500','KR','360750.KS'),('KODEX 미국S&P500','KR','379800.KS'),('KODEX 미국나스닥100','KR','379810.KS'),('KODEX 미국반도체','KR',''),('KODEX 미국AI전력핵심인프라','KR',''),('TIGER 미국필라델피아반도체나스닥','KR','381180.KS'),('QQQ','US','QQQ'),('SCHD','US','SCHD'),('VIG','US','VIG')]
-# Empty symbols deliberately require manual official-issuer ticker confirmation.
+WATCH=[('KODEX 미국AI소프트웨어TOP10','KR','0041D0.KS'),('TIGER 미국S&P500','KR','360750.KS'),('KODEX 미국S&P500','KR','379800.KS'),('KODEX 미국나스닥100','KR','379810.KS'),('KODEX 미국반도체','KR','390390.KS'),('KODEX 미국AI전력핵심인프라','KR','487230.KS'),('TIGER 미국필라델피아반도체나스닥','KR','381180.KS'),('QQQ','US','QQQ'),('SCHD','US','SCHD'),('VIG','US','VIG')]
+# Symbols are checked against the official issuer listings. An empty symbol keeps that row symbol_unverified with no price shown.
 INDEX=[('S&P 500','^GSPC'),('Nasdaq','^IXIC'),('SOX','^SOX'),('US 10Y yield','^TNX'),('USD/KRW','KRW=X')]
 UA={'User-Agent':'Mozilla/5.0 ETFStudyDashboard/1.0','Accept':'application/json'}
 def get(url):
