@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "title": "2026-12-16 ETF 시장 점검",
-    "summary": "ETF 10종 중 7종의 비공식 일별 시세 확인. 미확인 수치는 표시하지 않습니다. 뉴스 헤드라인은 검증된 인과관계가 아닙니다.",
+    "summary": "ETF 10종 중 10종의 비공식 일별 시세 확인. 미확인 수치는 표시하지 않습니다. 뉴스 헤드라인은 검증된 인과관계가 아닙니다.",
     "topics": [
       "ETF",
       "금리",
@@ -16,18 +16,20 @@
       {
         "name": "KODEX 미국AI소프트웨어TOP10",
         "market": "KR",
-        "symbol": null,
-        "status": "symbol_unverified",
-        "price": null,
-        "change_pct": null
+        "symbol": "0041D0.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 12390.0,
+        "change_pct": 1.85,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/0041D0.KS/history/"
       },
       {
         "name": "TIGER 미국S&P500",
         "market": "KR",
         "symbol": "360750.KS",
         "status": "unofficial_yahoo_daily",
-        "price": 23135.0,
-        "change_pct": -1.385,
+        "price": 23280.0,
+        "change_pct": -0.767,
         "asof": "2026-12-16",
         "source_url": "https://finance.yahoo.com/quote/360750.KS/history/"
       },
@@ -36,8 +38,8 @@
         "market": "KR",
         "symbol": "379800.KS",
         "status": "unofficial_yahoo_daily",
-        "price": 20970.0,
-        "change_pct": -1.341,
+        "price": 21110.0,
+        "change_pct": -0.682,
         "asof": "2026-12-16",
         "source_url": "https://finance.yahoo.com/quote/379800.KS/history/"
       },
@@ -46,34 +48,38 @@
         "market": "KR",
         "symbol": "379810.KS",
         "status": "unofficial_yahoo_daily",
-        "price": 22995.0,
-        "change_pct": -0.969,
+        "price": 23235.0,
+        "change_pct": 0.065,
         "asof": "2026-12-16",
         "source_url": "https://finance.yahoo.com/quote/379810.KS/history/"
       },
       {
         "name": "KODEX 미국반도체",
         "market": "KR",
-        "symbol": null,
-        "status": "symbol_unverified",
-        "price": null,
-        "change_pct": null
+        "symbol": "390390.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 38305.0,
+        "change_pct": 0.498,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/390390.KS/history/"
       },
       {
         "name": "KODEX 미국AI전력핵심인프라",
         "market": "KR",
-        "symbol": null,
-        "status": "symbol_unverified",
-        "price": null,
-        "change_pct": null
+        "symbol": "487230.KS",
+        "status": "unofficial_yahoo_daily",
+        "price": 13735.0,
+        "change_pct": 0.586,
+        "asof": "2026-12-16",
+        "source_url": "https://finance.yahoo.com/quote/487230.KS/history/"
       },
       {
         "name": "TIGER 미국필라델피아반도체나스닥",
         "market": "KR",
         "symbol": "381180.KS",
         "status": "unofficial_yahoo_daily",
-        "price": 31055.0,
-        "change_pct": -1.036,
+        "price": 31640.0,
+        "change_pct": 0.829,
         "asof": "2026-12-16",
         "source_url": "https://finance.yahoo.com/quote/381180.KS/history/"
       },
@@ -149,13 +155,18 @@
         "name": "USD/KRW",
         "symbol": "KRW=X",
         "status": "unofficial_yahoo_daily",
-        "price": 1355.92,
-        "change_pct": 2.47,
+        "price": 1351.87,
+        "change_pct": 2.164,
         "asof": "2026-12-16",
         "source_url": "https://finance.yahoo.com/quote/KRW%3DX/history/"
       }
     ],
     "news": [
+      {
+        "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+        "published": "Tue, 15 Dec 2026 20:57:02 GMT"
+      },
       {
         "title": "The Bank of Nvidia Opens a Buy Now, Pay Later Department - The Dark Side Of The Boom",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDdXSGtCUnpJcHJON083MXBhY0tLb2I2YkUxQlNlTE9YRUM4ZGR6aDYybjh6UHEzU1BEN1pfRS1IY1hwNW9GUFZXUVJ4WHI0Q2ZVemdnbEQ5N29pelNZbEhzalBCZWI2ZnNIY1VZTnVHd19iajFKZkxLaHpYczZLQ1hLOU4?oc=5",
@@ -173,16 +184,11 @@
       },
       {
         "title": "Amazon eyes $8B Nvidia chip sale and leaseback deal to ease AI spending strain - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEZuaC00RHFtUDUyeTF2SGV5RDJTemlGMUJHbnhZaml0dmN1S1RnSFdscHFrZXVXZF9DX19wQ3BQQV9RdGpCYlBiNUlmdjRHS1h3MS1DaFBlZzdjM284dFNHMUpKbWNXUThXSnp4LWlGYWU4LWtyQ1JNd0JMbmZyLXVJalFDVFliMC1KSXBaUVEzMEd2Q1pIM3UzeE1aVEZPLUh1ZUVtR3dFNHA0T2huMHJiZEM?oc=5",
-        "published": "Tue, 15 Dec 2026 09:17:48 GMT"
-      },
-      {
-        "title": "Reeling market, Nvidia worries shroud AI growth in uncertainty - Finance & Commerce",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakdOWTBqbzJVOWMwcE9ibm83RHlTQ3VGcmlETy1qOW50SjhHTXY0aWdGSWhmUzhhRV9RelJuOFVWaGlPN216OU9sYjdLQXR5RURQLUxucWQ5UEU4RnFucTU5bVhUMkhBUFNaMmxuMDEzVHdJbS1vTlZhM2lwSnN6eGV0QmZsNUt6SFdwR3lGU2lKZUsx?oc=5",
-        "published": "Mon, 14 Dec 2026 22:15:22 GMT"
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQlZRSF9VQ3RkZWtqMUx1TGZhNnJscmdIQ1d6ZE15V19vY0VvU3MyWEU1TzQ0c2lhZFJoWFJIV0RlU3F3ZjdSX1Nkcm9aLURyd3oxSkNZZmZwSTFOMGhINTRwQkVzYTRnRnB6WlNiRkRvUkhHbWxZSFBZYzZkcktEM2o5bm9hd2V4enlCdkFvdXU1QURRUC1sMFBoQ1cwMUw2QmVuN1FNbzZxei1MN3BhQU5ZTGFhc3dnZ0E?oc=5",
+        "published": "Tue, 15 Dec 2026 09:18:16 GMT"
       }
     ],
-    "generated_at": "2026-12-16T02:31:24.869474+00:00"
+    "generated_at": "2026-12-16T04:00:43.282894+00:00"
   },
   {
     "date": "2026-12-14",
